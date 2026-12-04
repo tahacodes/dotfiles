@@ -79,6 +79,9 @@ HISTSIZE=1000000
 SAVEHIST=1000000
 unsetopt hist_expire_dups_first hist_ignore_dups hist_ignore_space
 
+# Silence cryptography DSA deprecation warning emitted by ansible's ssh-agent module
+export PYTHONWARNINGS="ignore:DSA is deprecated"
+
 # Plugins from brew (syntax-highlighting must stay last)
 source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
