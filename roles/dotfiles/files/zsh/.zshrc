@@ -45,6 +45,7 @@ for item in "$HOME/.bin"/*; do
 done
 
 ##### General configs
+export TZ=UTC
 export LANG=en_US.UTF-8
 export GPG_TTY=$(tty)
 ulimit -n 65536
